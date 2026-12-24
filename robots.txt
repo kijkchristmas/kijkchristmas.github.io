@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://christmasmovies.online
+Sitemap: https://christmasmovies.online/sitemap.xml
